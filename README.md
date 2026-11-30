@@ -11,9 +11,9 @@
 - numpy
 
 Установка зависимостей:
-bash
+```bash
 pip install pandas numpy
-
+```
 
 ## Структура файлов
 
